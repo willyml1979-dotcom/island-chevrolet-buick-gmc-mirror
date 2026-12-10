@@ -1,7 +1,7 @@
 {
   "dealership": "Island Chevrolet Buick Gmc",
-  "generated_at": "2026-12-09T23:22:37",
-  "vehicle_count": 197,
+  "generated_at": "2026-12-10T09:08:21",
+  "vehicle_count": 188,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -688,17 +688,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Buick Encore GX Sport Touring",
-      "vin": "KL4AMESL6TB217004",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/fa92c610331d.html",
-      "year": 2026,
-      "make": "Buick",
-      "model": "Encore GX",
-      "condition": "new",
-      "price": 42534.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Buick Encore GX Avenir",
       "vin": "KL4AMGSL9TB238876",
       "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/017cf7aedc53.html",
@@ -794,7 +783,18 @@
       "make": "Buick",
       "model": "Envision",
       "condition": "new",
-      "price": 55613.0,
+      "price": 53913.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Buick Envista Sport Touring",
+      "vin": "KL47LBE27TB184237",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/f8c11b85ba14.html",
+      "year": 2026,
+      "make": "Buick",
+      "model": "Envista",
+      "condition": "new",
+      "price": 35984.0,
       "price_currency": "CAD"
     },
     {
@@ -817,17 +817,6 @@
       "model": "Silverado 2500",
       "condition": "used",
       "price": 79888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Blazer EV AWD RS FWD",
-      "vin": "3GNKDJRJXTS155092",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/a146c8230adc.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Blazer EV",
-      "condition": "new",
-      "price": 71025.0,
       "price_currency": "CAD"
     },
     {
@@ -864,17 +853,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Colorado 4WD Trail Boss",
-      "vin": "1GCPTEEK3T1342649",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/f8601252470a.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Colorado",
-      "condition": "new",
-      "price": 55637.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Colorado 4WD Work Truck",
       "vin": "1GCPTBEK4T1340214",
       "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/26f86f209375.html",
@@ -894,17 +872,6 @@
       "model": "Equinox EV",
       "condition": "new",
       "price": 45859.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Equinox EV LT AWD",
-      "vin": "3GN7DLRR8TS186431",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/9fd609b99d8d.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Equinox EV",
-      "condition": "new",
-      "price": 48614.0,
       "price_currency": "CAD"
     },
     {
@@ -970,7 +937,7 @@
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "new",
-      "price": 82294.0,
+      "price": 73894.0,
       "price_currency": "CAD"
     },
     {
@@ -992,7 +959,7 @@
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "new",
-      "price": 64596.0,
+      "price": 59896.0,
       "price_currency": "CAD"
     },
     {
@@ -1018,14 +985,69 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 2500 Custom",
-      "vin": "2GC4KME74T1241335",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/f4e06137c97c.html",
+      "name": "2026 Chevrolet Silverado 1500 Custom Trail Boss",
+      "vin": "3GCPKCEK1TG462250",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/d51cee77b8ef.html",
       "year": 2026,
       "make": "Chevrolet",
-      "model": "Silverado 2500",
+      "model": "Silverado 1500",
       "condition": "new",
-      "price": 73965.0,
+      "price": 61910.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 RST",
+      "vin": "1GCUKEED6TZ586336",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/ddee88217c36.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 79340.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 Custom",
+      "vin": "1GCPKBEK7TZ588445",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/b9cfc61baa84.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 70210.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 Custom",
+      "vin": "1GCPKBEK6TZ587058",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/baeb49459eab.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 70390.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 Custom",
+      "vin": "1GCPKBEK0TZ589128",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/f96693e378d6.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 70390.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 Custom",
+      "vin": "1GCPKBEK0TZ590991",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/83617e161eb3.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 70885.0,
       "price_currency": "CAD"
     },
     {
@@ -1036,18 +1058,7 @@
       "make": "Chevrolet",
       "model": "Silverado 3500",
       "condition": "new",
-      "price": 107329.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 3500 High Country",
-      "vin": "1GC4KVEY2TF352294",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/59a5d9062c75.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 3500",
-      "condition": "new",
-      "price": 117235.0,
+      "price": 95229.0,
       "price_currency": "CAD"
     },
     {
@@ -1058,29 +1069,7 @@
       "make": "Chevrolet",
       "model": "Silverado 3500",
       "condition": "new",
-      "price": 110018.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 3500 LT",
-      "vin": "2GC4KTEY2T1233656",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/d992ea8ad005.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 3500",
-      "condition": "new",
-      "price": 109196.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 3500 LT",
-      "vin": "1GC4KTEY5TF391305",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/275b670fcf39.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 3500",
-      "condition": "new",
-      "price": 108794.0,
+      "price": 120404.0,
       "price_currency": "CAD"
     },
     {
@@ -1106,17 +1095,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 3500 Work Truck",
-      "vin": "1GC4KSE70TF445868",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/57097f784ea4.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 3500",
-      "condition": "new",
-      "price": 76781.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Silverado 3500 LTZ",
       "vin": "1GC4KUEY4TF449944",
       "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/3ee0df9e024a.html",
@@ -1136,17 +1114,6 @@
       "model": "Silverado 3500",
       "condition": "new",
       "price": -9500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado EV Max Range Work Truck 4WD",
-      "vin": "1GC10WEL7TU420099",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/23220f82337b.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado EV",
-      "condition": "new",
-      "price": 87740.0,
       "price_currency": "CAD"
     },
     {
@@ -1260,6 +1227,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Chevrolet Trax 2RS",
+      "vin": "KL77LJE25TC326379",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/02ccfcf0357a.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Trax",
+      "condition": "new",
+      "price": 35040.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 GMC Acadia Elevation",
       "vin": "1GKENNKS2TJ375717",
       "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/7909ee48647d.html",
@@ -1370,17 +1348,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 GMC Canyon AT4",
-      "vin": "1GTP2DEK7T1319193",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/d1986ef03c70.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Canyon",
-      "condition": "new",
-      "price": 67960.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 GMC HUMMER EV Pickup 2X FWD",
       "vin": "1GT4EADD9TU604892",
       "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/b22a7644012a.html",
@@ -1403,17 +1370,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 GMC Sierra 1500 Regular Cab Pro",
-      "vin": "3GTNUAEK1TG258523",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/5739597f0162.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "new",
-      "price": 57936.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 GMC Sierra 1500 Pro",
       "vin": "1GTRUAED9TZ257672",
       "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/05fe1b73fd18.html",
@@ -1421,7 +1377,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "new",
-      "price": 66136.0,
+      "price": 63836.0,
       "price_currency": "CAD"
     },
     {
@@ -1432,7 +1388,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "new",
-      "price": 66329.0,
+      "price": 64229.0,
       "price_currency": "CAD"
     },
     {
@@ -1443,7 +1399,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "new",
-      "price": 74873.0,
+      "price": 68906.0,
       "price_currency": "CAD"
     },
     {
@@ -1454,7 +1410,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "new",
-      "price": 72044.0,
+      "price": 69181.0,
       "price_currency": "CAD"
     },
     {
@@ -1465,40 +1421,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "new",
-      "price": 75975.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Sierra 1500 Elevation",
-      "vin": "1GTUUCED9TZ470790",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/28f05aa0c8aa.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "new",
-      "price": 72704.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Sierra 1500 Elevation",
-      "vin": "3GTPUCEK7TG486515",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/4a8426d57a40.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "new",
-      "price": 66954.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Sierra 1500 Elevation",
-      "vin": "1GTUUCED7TZ468407",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/18975238e710.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "new",
-      "price": 73730.0,
+      "price": 69875.0,
       "price_currency": "CAD"
     },
     {
@@ -1543,17 +1466,6 @@
       "model": "Sierra 1500",
       "condition": "new",
       "price": 87020.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Sierra 1500 AT4",
-      "vin": "1GTUUEE88TZ484680",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/35bbd4f2ced6.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "new",
-      "price": 85146.0,
       "price_currency": "CAD"
     },
     {
@@ -1609,6 +1521,17 @@
       "model": "Sierra 1500",
       "condition": "new",
       "price": 82385.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 GMC Sierra 1500 Elevation",
+      "vin": "1GTPUCEK2TZ475387",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/f5e5c0becb01.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "new",
+      "price": 65635.0,
       "price_currency": "CAD"
     },
     {
@@ -1674,18 +1597,7 @@
       "make": "GMC",
       "model": "Sierra 3500HD",
       "condition": "new",
-      "price": 118171.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Sierra 3500HD Denali",
-      "vin": "1GT4UWEY0TF351774",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/d49f68e813d4.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 3500HD",
-      "condition": "new",
-      "price": 119319.0,
+      "price": 112571.0,
       "price_currency": "CAD"
     },
     {
@@ -1741,28 +1653,6 @@
       "model": "Sierra 3500HD",
       "condition": "new",
       "price": 113287.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Sierra 3500HD Pro",
-      "vin": "1GT4USE70TF434573",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/dd75c0799d9c.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 3500HD",
-      "condition": "new",
-      "price": 75950.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Sierra 3500HD Pro",
-      "vin": "1GT4USE71TF436994",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/b3de60f04560.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 3500HD",
-      "condition": "new",
-      "price": 75300.0,
       "price_currency": "CAD"
     },
     {
@@ -1883,7 +1773,7 @@
       "make": "GMC",
       "model": "Terrain",
       "condition": "new",
-      "price": 52703.0,
+      "price": 51303.0,
       "price_currency": "CAD"
     },
     {
@@ -1894,7 +1784,7 @@
       "make": "GMC",
       "model": "Yukon",
       "condition": "new",
-      "price": 118085.0,
+      "price": 114085.0,
       "price_currency": "CAD"
     },
     {
@@ -1905,7 +1795,7 @@
       "make": "GMC",
       "model": "Yukon",
       "condition": "new",
-      "price": 108875.0,
+      "price": 105875.0,
       "price_currency": "CAD"
     },
     {
@@ -1953,39 +1843,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Bolt LT",
-      "vin": "1G1FY6EV4VF120763",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/6a8a10871514.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 41185.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt RS",
-      "vin": "1G1FZ6EV6VF120745",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/9d214bde5eb1.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 40706.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt LT",
-      "vin": "1G1FY6EV4VF124733",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/136adb15ace0.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 40190.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Chevrolet Bolt RS",
       "vin": "1G1FZ6EVXVF121381",
       "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/a7783e7d819b.html",
@@ -2030,6 +1887,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Chevrolet Bolt RS",
+      "vin": "1G1FZ6EV0VF119400",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/2b498c013274.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Bolt",
+      "condition": "new",
+      "price": 40202.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Chevrolet Corvette 2LZ",
       "vin": "1G1YE2D38V5600157",
       "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/6af109d4c865.html",
@@ -2048,7 +1916,7 @@
       "make": "Chevrolet",
       "model": "Corvette",
       "condition": "new",
-      "price": 106145.0,
+      "price": 99870.0,
       "price_currency": "CAD"
     },
     {
@@ -2085,17 +1953,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Equinox EV LT1 w/PCY",
-      "vin": "3GN7DMRR3VS111368",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/7b67c81077e9.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Equinox EV",
-      "condition": "new",
-      "price": 49049.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Chevrolet Equinox EV RS",
       "vin": "3GN7DSRR6VS112518",
       "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/3aae17e13fe3.html",
@@ -2107,14 +1964,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Equinox EV RS",
-      "vin": "3GN7DSRP3VS112541",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/30935ee102a0.html",
+      "name": "2027 Chevrolet Equinox EV LT1 w/PCY",
+      "vin": "3GN7DMRR1VS115029",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/c22bc665f0b6.html",
       "year": 2027,
       "make": "Chevrolet",
       "model": "Equinox EV",
       "condition": "new",
-      "price": 49086.0,
+      "price": 49481.0,
       "price_currency": "CAD"
     },
     {
@@ -2129,17 +1986,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Equinox AWD RS",
-      "vin": "3GNAXTEG0VL235684",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/52bcd02cb807.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Equinox",
-      "condition": "new",
-      "price": 52185.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Chevrolet Equinox AWD LT",
       "vin": "3GNAXPEG0VL266229",
       "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/8c1d099894a2.html",
@@ -2151,12 +1997,61 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Silverado 1500 Trail Boss",
-      "vin": "3GCUKFEM6VG112881",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/bb8f69c34ea4.html",
+      "name": "2027 Chevrolet Silverado 1500 High Country",
+      "vin": "3GCUKDEM2VG101834",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/7111a21b65d6.html",
       "year": 2027,
       "make": "Chevrolet",
       "model": "Silverado 1500",
+      "condition": "new",
+      "price": 104580.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Traverse Z71",
+      "vin": "1GNEVJKS2VJ209065",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/dab433d9cd09.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Traverse",
+      "condition": "new",
+      "price": 67508.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 GMC Sierra 1500 Denali",
+      "vin": "3GTUULE81VG127879",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/d30a06b28651.html",
+      "year": 2027,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "new"
+    },
+    {
+      "name": "2027 GMC Sierra 1500 Denali",
+      "vin": "3GTUULE88VG127880",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/9a52969eb2fd.html",
+      "year": 2027,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "new"
+    },
+    {
+      "name": "2027 GMC Sierra EV Max Range Denali",
+      "vin": "1GT4EYEL2VU401165",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/1d509f04bd11.html",
+      "year": 2027,
+      "make": "GMC",
+      "model": "Sierra EV",
+      "condition": "new"
+    },
+    {
+      "name": "2027 GMC Sierra EV Max Range Denali",
+      "vin": "1GT4EYEL2VU401408",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/97694f01a051.html",
+      "year": 2027,
+      "make": "GMC",
+      "model": "Sierra EV",
       "condition": "new"
     },
     {
