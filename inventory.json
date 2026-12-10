@@ -1,40 +1,31 @@
 {
   "dealership": "Island Chevrolet Buick Gmc",
-  "generated_at": "2026-11-18T17:10:43",
-  "vehicle_count": 199,
+  "generated_at": "2026-12-09T23:22:37",
+  "vehicle_count": 197,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "2011 Chevrolet Colorado LT W/1SA",
-      "vin": "1GCESCF9XB8136907",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/91b3b0362bd4.html",
-      "year": 2011,
-      "make": "Chevrolet",
-      "model": "Colorado",
+      "name": "2012 Toyota Tacoma Double Cab BASE | 6-Speed Manual | Seat Covers | 4x4",
+      "vin": "5TFLU4EN2CX037592",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/84d8c12d5435.html",
+      "year": 2012,
+      "make": "Toyota",
+      "model": "Tacoma",
       "condition": "used",
-      "price": 14888.0,
+      "price": 26888.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2011 Mercedes-Benz GLK-Class GLK 350 | Low KM | Sunroof | Leather | Heated Seats",
-      "vin": "WDCGG8HB1BF577760",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/7e492ed3affa.html",
-      "year": 2011,
-      "make": "Mercedes-Benz",
-      "model": "GLK-Class GLK 350",
-      "condition": "used",
-      "price": 11888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 Chevrolet Silverado 1500 LT",
-      "vin": "3GCUKREC7FG437078",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/cffb14d3194c.html",
-      "year": 2015,
+      "name": "2014 Chevrolet Silverado 1500 LT w/1LT | Low KM | Tonneau Cover | Cruise Control | Bluetooth",
+      "vin": "1GCVKREH3EZ132904",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/e2b71fa127f4.html",
+      "year": 2014,
       "make": "Chevrolet",
       "model": "Silverado 1500",
-      "condition": "used"
+      "condition": "used",
+      "price": 23888.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2015 Chevrolet Silverado 3500 LTZ",
@@ -48,37 +39,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2015 Volkswagen Golf GTI Autobahn | All Weather Tires | Sunroof | Leather Seats",
-      "vin": "3VW4T7AU3FM045293",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/17a33895e3ee.html",
-      "year": 2015,
-      "make": "Volkswagen",
-      "model": "Golf GTI",
-      "condition": "used",
-      "price": 13888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2016 Buick Enclave Premium | 7 Passenger /w Middle Row Bucket Seats | Sunroof | Leather | All Wheel Drive",
-      "vin": "5GAKVCKD0GJ141619",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/e8382d9d49a8.html",
-      "year": 2016,
-      "make": "Buick",
-      "model": "Enclave",
-      "condition": "used",
-      "price": 24888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2016 Chevrolet Impala LT",
-      "vin": "2G1115S38G9205113",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/cbe33a2ba71c.html",
-      "year": 2016,
-      "make": "Chevrolet",
-      "model": "Impala",
-      "condition": "used"
-    },
-    {
       "name": "2016 Jeep Grand Cherokee Laredo",
       "vin": "1C4RJFAG7GC354285",
       "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/3a5c0c5445b3.html",
@@ -87,17 +47,6 @@
       "model": "Grand Cherokee",
       "condition": "used",
       "price": 15888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Buick Envision Essence | Moonroof | All Wheel Drive | Navigation | Heated Front & Rear Seats",
-      "vin": "LRBFXDSA8HD196663",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/8bec43feecf7.html",
-      "year": 2017,
-      "make": "Buick",
-      "model": "Envision",
-      "condition": "used",
-      "price": 18888.0,
       "price_currency": "CAD"
     },
     {
@@ -112,17 +61,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Kia Forte Sedan LX+",
-      "vin": "3KPFL4A75HE094304",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/12a4da1e3151.html",
-      "year": 2017,
-      "make": "Kia",
-      "model": "Forte",
-      "condition": "used",
-      "price": 8662.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2018 Ford Edge Titanium",
       "vin": "2FMPK4K90JBB21909",
       "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/8519d27a2d86.html",
@@ -130,18 +68,7 @@
       "make": "Ford",
       "model": "Edge",
       "condition": "used",
-      "price": 22888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 GMC Sierra 3500HD SLT | DVD Player Rear Seats | Leather | Sunroof | Duramax Diesel",
-      "vin": "1GT42XCY3JF278198",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/d7b62c12c4ef.html",
-      "year": 2018,
-      "make": "GMC",
-      "model": "Sierra 3500HD",
-      "condition": "used",
-      "price": 41888.0,
+      "price": 19888.0,
       "price_currency": "CAD"
     },
     {
@@ -156,28 +83,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Jeep Grand Cherokee SRT | 6.4L V8 HEMI | Leather | Moonroof | Low KM",
-      "vin": "1C4RJFDJ5JC212869",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/246cd14b44fb.html",
-      "year": 2018,
-      "make": "Jeep",
-      "model": "Grand Cherokee",
-      "condition": "used",
-      "price": 55888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 RAM 1500 Classic Quad Cab ST | Tonneau Cover | Running Boards | Box Liner | All Weather Floor Liners",
-      "vin": "1C6RR7FG4KS736111",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/c307ca957d60.html",
-      "year": 2019,
-      "make": "RAM",
-      "model": "1500 Classic",
-      "condition": "used",
-      "price": 22888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2019 Toyota Corolla Hatchback SE | 18-Inch Alloy Wheels | All Weather Floor Mats | Heated Seats | Low KM",
       "vin": "JTNK4RBE3K3008049",
       "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/1f2dbbccbff8.html",
@@ -185,7 +90,7 @@
       "make": "Toyota",
       "model": "Corolla",
       "condition": "used",
-      "price": 19888.0,
+      "price": 19828.0,
       "price_currency": "CAD"
     },
     {
@@ -211,6 +116,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2020 Toyota RAV4 Hybrid Hybrid XLE | Lane Departure Warning | Forward Collision Alert | EV Mode",
+      "vin": "2T3RWRFV9LW061912",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/6a8d9e6ace13.html",
+      "year": 2020,
+      "make": "Toyota",
+      "model": "RAV4 Hybrid Hybrid",
+      "condition": "used",
+      "price": 30888.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2020 Toyota RAV4 Trail | Up to 69.8 cubic feet of storage space | Sunroof | Leather | Hitch Receiver",
       "vin": "2T3J1RFV1LW113125",
       "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/5c784c517c63.html",
@@ -222,12 +138,23 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Toyota Tacoma Double Cab UNKNOWN",
-      "vin": "5TFCZ5ANXLX215083",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/cb6889ad467b.html",
-      "year": 2020,
-      "make": "Toyota",
-      "model": "Tacoma",
+      "name": "2021 Chevrolet Silverado 1500 High Country | Tonneau Cover | All Weather Floor Liners | Sunroof",
+      "vin": "1GCUYHET1MZ321266",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/2786213b770e.html",
+      "year": 2021,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "used",
+      "price": 44888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Chevrolet Silverado 3500 LTZ | Duramax Diesel | 445 HP | 910 lb-ft of Torque | Front Bucket Seats /w Center Console",
+      "vin": "1GC4YUEY9MF248749",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/8f67df2aebde.html",
+      "year": 2021,
+      "make": "Chevrolet",
+      "model": "Silverado 3500",
       "condition": "used",
       "price": 48888.0,
       "price_currency": "CAD"
@@ -242,15 +169,6 @@
       "condition": "used",
       "price": 45888.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "2021 GMC Sierra 1500 | Low KM |  Canopy | Apple Carplay | Android Auto",
-      "vin": "1GTR9AEF1MZ193115",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/a96148075869.html",
-      "year": 2021,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "used"
     },
     {
       "name": "2021 Hyundai Kona Preferred | Blind Spot Detection | All Wheel Drive | Apple Carplay | Android Auto",
@@ -275,6 +193,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2021 Nissan Kicks SR | Low KM | Heated Seats | Heated Steering Wheel",
+      "vin": "3N1CP5DV0ML557126",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/74ce36fe296d.html",
+      "year": 2021,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "used",
+      "price": 19888.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2021 Toyota RAV4 XLE | All Wheel Drive | Leather | Sunroof | Power Liftgate",
       "vin": "2T3R1RFV6MC212206",
       "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/338692714c6b.html",
@@ -282,7 +211,7 @@
       "make": "Toyota",
       "model": "RAV4",
       "condition": "used",
-      "price": 30888.0,
+      "price": 29888.0,
       "price_currency": "CAD"
     },
     {
@@ -297,14 +226,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Chevrolet Equinox LT | Low KM | Apple Carplay | Android Auto | Lane Departure Warning",
-      "vin": "3GNAXKEV2NL280845",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/687b56659f9c.html",
+      "name": "2022 Chevrolet Bolt EV 1LT | Up to 417 KM of Range!!! | Heated Seats | Apple Carplay | Android Auto",
+      "vin": "1G1FW6S08N4101661",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/46bea7155334.html",
       "year": 2022,
       "make": "Chevrolet",
-      "model": "Equinox",
+      "model": "Bolt EV",
       "condition": "used",
-      "price": 21888.0,
+      "price": 24888.0,
       "price_currency": "CAD"
     },
     {
@@ -319,25 +248,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Chevrolet Silverado 3500 LT | All Weather Floor Liners | Duramax Diesel | Heated Front Seats",
-      "vin": "1GC4YTEY1NF309913",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/21bedd1ba6b3.html",
+      "name": "2022 Chevrolet Silverado 3500 High Country | All Weather Floor Liners | Sunroof",
+      "vin": "1GC4YVEY9NF343691",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/2ae368e98962.html",
       "year": 2022,
       "make": "Chevrolet",
       "model": "Silverado 3500",
       "condition": "used",
-      "price": 59888.0,
+      "price": 68888.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 GMC Sierra 1500 Pro",
-      "vin": "1GTPUAEK7NZ598013",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/fc6e6259a187.html",
+      "name": "2022 GMC Savana 2500 Cargo Van UNKNOWN",
+      "vin": "1GTW7BFP0N1139262",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/021c65a47f9f.html",
       "year": 2022,
       "make": "GMC",
-      "model": "Sierra 1500",
+      "model": "Savana",
       "condition": "used",
-      "price": 39888.0,
+      "price": 33888.0,
       "price_currency": "CAD"
     },
     {
@@ -381,7 +310,7 @@
       "make": "Toyota",
       "model": "Tundra",
       "condition": "used",
-      "price": 48888.0,
+      "price": 47888.0,
       "price_currency": "CAD"
     },
     {
@@ -407,14 +336,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Chevrolet Bolt EUV LT | Up To 397 KM of Range | Leather | Apple Carplay | Android Auto",
-      "vin": "1G1FY6S07P4190006",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/2a7e1905726e.html",
+      "name": "2023 Chevrolet Blazer LT | All Wheel Drive | All Weather Floor Liners | All Weather Cargo Liner",
+      "vin": "3GNKBHRS7PS105456",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/9383c18a8dbc.html",
       "year": 2023,
       "make": "Chevrolet",
-      "model": "Bolt EUV",
+      "model": "Blazer",
       "condition": "used",
-      "price": 26888.0,
+      "price": 29888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Chevrolet Suburban Z71",
+      "vin": "1GNSKDKD9PR426955",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/133032de8b50.html",
+      "year": 2023,
+      "make": "Chevrolet",
+      "model": "Suburban",
+      "condition": "used",
+      "price": 64888.0,
       "price_currency": "CAD"
     },
     {
@@ -440,7 +380,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 GMC Sierra 1500 Pro",
+      "name": "2023 GMC Sierra 1500 Pro | Low KM | LED Blade Light |Spray-On Liner | Apple Carplay | Android Auto",
       "vin": "1GTPUAEK3PZ137944",
       "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/4c8cdcac7dc9.html",
       "year": 2023,
@@ -451,6 +391,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 GMC Sierra 1500 AT4X | AEV Edition | Kicker Tailgate Speaker | All Weather Floor Liners | Multimatic DSSV Suspension",
+      "vin": "3GTUUFEL5PG217531",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/a3b3d7a889b1.html",
+      "year": 2023,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "used",
+      "price": 64888.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 GMC Sierra 3500HD Denali | Forest Metallic | Duramax Diesel | Heads-Up Display | HD Surround Vision",
       "vin": "1GT49WEY9PF223606",
       "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/3d881978ccc9.html",
@@ -458,7 +409,7 @@
       "make": "GMC",
       "model": "Sierra 3500HD",
       "condition": "used",
-      "price": 82888.0,
+      "price": 78888.0,
       "price_currency": "CAD"
     },
     {
@@ -469,7 +420,7 @@
       "make": "RAM",
       "model": "1500",
       "condition": "used",
-      "price": 49888.0,
+      "price": 47888.0,
       "price_currency": "CAD"
     },
     {
@@ -484,25 +435,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Buick Envision Sport Touring | 360 Surround Vision | Moonroof | Leather | Low KM",
-      "vin": "LRBFZPE40RD073572",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/89fe4ffdf749.html",
+      "name": "2024 Audi Q5 Technik | Hybrid | Surround Vision Camera | Moonroof | All Wheel Drive",
+      "vin": "WA1FAAFY4R2105193",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/dd3263801bdc.html",
       "year": 2024,
-      "make": "Buick",
-      "model": "Envision",
+      "make": "Audi",
+      "model": "Q5",
       "condition": "used",
-      "price": 36888.0,
+      "price": 46888.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Chevrolet Colorado 4WD Work Truck | Forward Collision Alert | Automatic Emergency Braking | Advanced Trailering Package",
-      "vin": "1GCPTBEK0R1239681",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/4677957cbee7.html",
+      "name": "2024 Buick Encore GX Sport Touring | All Wheel Drive | Sunroof | Surround Vision Camera",
+      "vin": "KL4AMESL5RB144040",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/6c3a1d5d18fe.html",
       "year": 2024,
-      "make": "Chevrolet",
-      "model": "Colorado",
+      "make": "Buick",
+      "model": "Encore GX",
       "condition": "used",
-      "price": 41888.0,
+      "price": 26661.0,
       "price_currency": "CAD"
     },
     {
@@ -514,6 +465,17 @@
       "model": "Malibu",
       "condition": "used",
       "price": 21888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Chevrolet Silverado 1500 LT Trail Boss | Duramax Diesel | Sunroof | Navigation | Front Bucket Seats /w Center Console",
+      "vin": "3GCUDFE8XRG416587",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/36ccff040241.html",
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "used",
+      "price": 53888.0,
       "price_currency": "CAD"
     },
     {
@@ -536,6 +498,17 @@
       "model": "Trailblazer",
       "condition": "used",
       "price": 26888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 GMC Canyon Denali | Soft Tonneau Cover | Denali Mud Flaps | Sunroof",
+      "vin": "1GTP6FEK9R1277814",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/cf6ebf7d5dd6.html",
+      "year": 2024,
+      "make": "GMC",
+      "model": "Canyon",
+      "condition": "used",
+      "price": 53888.0,
       "price_currency": "CAD"
     },
     {
@@ -572,17 +545,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Jeep Wrangler Rubicon 392 | 470-hp 6.4L HEMI V8 | Full-time 4WD | 35-inch Tires | Low KM",
-      "vin": "1C4RJXSJ5RW122995",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/1e454286451a.html",
-      "year": 2024,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "used",
-      "price": 90888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Toyota Tundra SR | Average KM | Apple Carplay | Android Auto",
       "vin": "5TFLA5DB9RX177525",
       "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/31da187325a0.html",
@@ -613,6 +575,17 @@
       "model": "Enclave",
       "condition": "used",
       "price": 57888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Buick Envista Sport Touring | Sunroof | Leather | Remote Start | Heated Seats",
+      "vin": "KL47LBE26SB046509",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/fc7252c1c5ed.html",
+      "year": 2025,
+      "make": "Buick",
+      "model": "Envista",
+      "condition": "used",
+      "price": 27888.0,
       "price_currency": "CAD"
     },
     {
@@ -660,17 +633,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Chevrolet Trailblazer LT | All Wheel Drive | Apple Carplay | Android Auto |",
-      "vin": "KL79MRSL1SB186451",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/b21e51b9fa5b.html",
-      "year": 2025,
-      "make": "Chevrolet",
-      "model": "Trailblazer",
-      "condition": "used",
-      "price": 28588.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Chrysler Pacifica Limited | 7 Passenger | Moonroof | Power Side Doors | Power Rear Hatch | Navigation | Leather",
       "vin": "2C4RC1GG6SR532983",
       "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/2082371edb6a.html",
@@ -682,14 +644,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Honda HR-V LX | All Wheel Drive | Apple Carplay | Android Auto | Lane Keep Assist",
-      "vin": "3CZRZ2H36SM105675",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/db39ec09a755.html",
+      "name": "2025 Ford Escape Active | All Wheel Drive | Heated Seats | Apple Carplay | Android Auto",
+      "vin": "1FMCU9GN9SUB25061",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/431fc94ac849.html",
       "year": 2025,
-      "make": "Honda",
-      "model": "HR-V",
+      "make": "Ford",
+      "model": "Escape",
       "condition": "used",
-      "price": 30888.0,
+      "price": 25888.0,
       "price_currency": "CAD"
     },
     {
@@ -700,7 +662,18 @@
       "make": "RAM",
       "model": "1500",
       "condition": "used",
-      "price": 44888.0,
+      "price": 43888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Toyota Corolla Cross LE | Heated Seats | Cargo Shade | Heated Steering Wheel",
+      "vin": "7MUCAAAG3SV140805",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/a5a89eac8e68.html",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "Corolla Cross",
+      "condition": "used",
+      "price": 32888.0,
       "price_currency": "CAD"
     },
     {
@@ -832,7 +805,7 @@
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "used",
-      "price": 66888.0,
+      "price": 64888.0,
       "price_currency": "CAD"
     },
     {
@@ -1305,7 +1278,18 @@
       "make": "GMC",
       "model": "Acadia",
       "condition": "used",
-      "price": 60888.0,
+      "price": 59888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 GMC Terrain AWD AT4",
+      "vin": "3GKALYEG3TL174396",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/c9e1980369a5.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Terrain",
+      "condition": "used",
+      "price": 49900.0,
       "price_currency": "CAD"
     },
     {
