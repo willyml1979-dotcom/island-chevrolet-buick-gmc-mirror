@@ -1,6 +1,6 @@
 {
   "dealership": "Island Chevrolet Buick Gmc",
-  "generated_at": "2026-12-10T23:16:06",
+  "generated_at": "2026-12-11T02:43:05",
   "vehicle_count": 188,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -706,7 +706,7 @@
       "make": "Buick",
       "model": "Encore GX",
       "condition": "new",
-      "price": 35875.0,
+      "price": 33975.0,
       "price_currency": "CAD"
     },
     {
@@ -717,7 +717,7 @@
       "make": "Buick",
       "model": "Envision",
       "condition": "new",
-      "price": 52669.0,
+      "price": 53269.0,
       "price_currency": "CAD"
     },
     {
@@ -728,7 +728,7 @@
       "make": "Buick",
       "model": "Envision",
       "condition": "new",
-      "price": 53414.0,
+      "price": 53614.0,
       "price_currency": "CAD"
     },
     {
@@ -739,7 +739,7 @@
       "make": "Buick",
       "model": "Envision",
       "condition": "new",
-      "price": 50388.0,
+      "price": 52327.0,
       "price_currency": "CAD"
     },
     {
@@ -772,18 +772,7 @@
       "make": "Buick",
       "model": "Envision",
       "condition": "new",
-      "price": 48152.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Buick Envision Sport Touring",
-      "vin": "LRBFZPR48TD092128",
-      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/4330c8577762.html",
-      "year": 2026,
-      "make": "Buick",
-      "model": "Envision",
-      "condition": "new",
-      "price": 53913.0,
+      "price": 47652.0,
       "price_currency": "CAD"
     },
     {
@@ -820,14 +809,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Blazer EV AWD RS FWD",
+      "name": "2026 Chevrolet Blazer EV AWD RS",
       "vin": "3GNKDJRJ5TS139379",
       "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/650f81696f8a.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Blazer EV",
       "condition": "new",
-      "price": 68533.0,
+      "price": 62296.0,
       "price_currency": "CAD"
     },
     {
@@ -860,7 +849,7 @@
       "make": "Chevrolet",
       "model": "Colorado",
       "condition": "new",
-      "price": 50900.0,
+      "price": 52695.0,
       "price_currency": "CAD"
     },
     {
@@ -1432,7 +1421,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "new",
-      "price": 76469.0,
+      "price": 69869.0,
       "price_currency": "CAD"
     },
     {
@@ -1443,7 +1432,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "new",
-      "price": 76469.0,
+      "price": 69869.0,
       "price_currency": "CAD"
     },
     {
@@ -1454,7 +1443,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "new",
-      "price": 76469.0,
+      "price": 69869.0,
       "price_currency": "CAD"
     },
     {
@@ -1498,7 +1487,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "new",
-      "price": 78935.0,
+      "price": 79034.0,
       "price_currency": "CAD"
     },
     {
@@ -1850,7 +1839,7 @@
       "make": "Chevrolet",
       "model": "Bolt",
       "condition": "new",
-      "price": -5500.0,
+      "price": -5750.0,
       "price_currency": "CAD"
     },
     {
@@ -1872,7 +1861,7 @@
       "make": "Chevrolet",
       "model": "Bolt",
       "condition": "new",
-      "price": 40091.0,
+      "price": 38904.0,
       "price_currency": "CAD"
     },
     {
@@ -1895,6 +1884,17 @@
       "model": "Bolt",
       "condition": "new",
       "price": 40202.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Bolt LT",
+      "vin": "1G1FY6EV3VF118874",
+      "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/new/77507afc016c.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Bolt",
+      "condition": "new",
+      "price": 40781.0,
       "price_currency": "CAD"
     },
     {
@@ -2062,7 +2062,7 @@
       "make": "GMC",
       "model": "Yukon",
       "condition": "new",
-      "price": 109625.0,
+      "price": 110450.0,
       "price_currency": "CAD"
     }
   ]
