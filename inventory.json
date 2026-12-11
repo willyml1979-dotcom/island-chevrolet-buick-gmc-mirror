@@ -1,6 +1,6 @@
 {
   "dealership": "Island Chevrolet Buick Gmc",
-  "generated_at": "2026-12-10T09:08:21",
+  "generated_at": "2026-12-10T23:16:06",
   "vehicle_count": 188,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -39,14 +39,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Jeep Grand Cherokee Laredo",
+      "name": "2016 Jeep Grand Cherokee Laredo | Up to 68.3 Cubic Feet of Cargo Space | Fog Lights | 4WD",
       "vin": "1C4RJFAG7GC354285",
       "url": "https://willyml1979-dotcom.github.io/island-chevrolet-buick-gmc-mirror/used/3a5c0c5445b3.html",
       "year": 2016,
       "make": "Jeep",
       "model": "Grand Cherokee",
       "condition": "used",
-      "price": 15888.0,
+      "price": 15721.0,
       "price_currency": "CAD"
     },
     {
@@ -101,7 +101,7 @@
       "make": "Chevrolet",
       "model": "Silverado 3500",
       "condition": "used",
-      "price": 60888.0,
+      "price": 57888.0,
       "price_currency": "CAD"
     },
     {
@@ -167,7 +167,7 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 45888.0,
+      "price": 44888.0,
       "price_currency": "CAD"
     },
     {
@@ -277,7 +277,7 @@
       "make": "GMC",
       "model": "Sierra 3500HD",
       "condition": "used",
-      "price": 83888.0,
+      "price": 80888.0,
       "price_currency": "CAD"
     },
     {
@@ -541,7 +541,7 @@
       "make": "GMC",
       "model": "Sierra 3500HD",
       "condition": "used",
-      "price": 96888.0,
+      "price": 95888.0,
       "price_currency": "CAD"
     },
     {
@@ -596,7 +596,7 @@
       "make": "Chevrolet",
       "model": "Equinox",
       "condition": "used",
-      "price": 31888.0,
+      "price": 30888.0,
       "price_currency": "CAD"
     },
     {
@@ -816,7 +816,7 @@
       "make": "Chevrolet",
       "model": "Silverado 2500",
       "condition": "used",
-      "price": 79888.0,
+      "price": 75888.0,
       "price_currency": "CAD"
     },
     {
